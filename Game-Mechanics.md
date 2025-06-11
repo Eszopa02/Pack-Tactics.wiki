@@ -7,6 +7,9 @@
 * Character Selection Screen (Bank Heist - Choose your character based on player stats (Art could be a full character drawing, an icon of a face, or a black silhouette)
 * Crew Selection Screen (Based on your trust/credibility, you can choose which character you bring with you on the heist)
 * Minigames/Dialogue Activities - Level up your stats
+* Character is greyed out when not speaking, when multiple characters are on screen. 
+* Sprite movement (character jiggle, shake)
+* Lines vibrate/move (potentially background or even characters) (might be a shader?)
 
 
 
