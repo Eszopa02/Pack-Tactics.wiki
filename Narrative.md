@@ -8,7 +8,7 @@
 
 # Characters
 ***
-* Deer Character, Dog Character, Lion Character, Secretary Bird Character
+* Deer Character, Dog Character, Lion Character, Secretary Bird Character. Bat Character
 * A character that betrays you if you fail
 * A character who admits they would have killed you if you failed
 * A character who admits they would have killed you if you succeeded
