@@ -1,5 +1,11 @@
 # Characters
 
+***
+
+# Exposition/Introduction
+
+***
+
 
 ***
 ## Conflict/Rising Action
