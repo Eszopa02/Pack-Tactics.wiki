@@ -1,3 +1,11 @@
+# Story
+***
+* You have 5-7 days to prepare for the bank heist, each day you choose to spend with a different character and help them with their preparations. The final day before the mission is a choice to spend time with a character to give you the chance to increase your relationship. 
+* Player has a choice who they spend time with, but they can only spend 1-2 (maybe 3) days with a certain character. 
+* Consequence if you agree to speak to someone and don't end up doing it (loss of points)
+* Last day is a relaxed day with the whole team (it is worth double either the positive or negative points)
+
+
 # Characters
 ***
 * Deer Character, Dog Character, Lion Character, Secretary Bird Character
