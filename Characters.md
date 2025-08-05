@@ -36,6 +36,7 @@
 * Nationality: American
 
 ### Potential Intro Section:
+
 The sounds of the machine shop are loud and overwhelming at first. Between power drills and ignition sputtering, there is an immediate assault on your senses. Following the source of the noise you catch sight of who you can assume to be your promised mechanic. A lion, half of their body obscured under a large truck they seemed to be working on. You stand there awkwardly for a while, waiting for a break in the volume to finally announce yourself. The individual before you glances in your direction, setting down their tools before sliding their cart out from under the vehicle. They rise to greet you extending a hand, the other moving to rub the back of their neck awkwardly.
 
 ***
@@ -69,6 +70,38 @@ The sounds of the machine shop are loud and overwhelming at first. Between power
 
 ### Potential Intro Section:
 You take your seat at the cafe, you're taking a moment to collect your thoughts, quietly muttering a plan to yourself as you slowly grip the mug the barista has placed in front of you. There's not much time to come up with a plan to pull this job off, and even less so to find people actually interested in taking the job. You continue to mutter to yourself in between sips, the coffee helping to straighten your thoughts, and the details of potential routes and avenues to take shoddily snapping together. You take another sip, and that's when you notice her, a fox subtly eyeing you from the corner of the cafe, her red ears twitching a little as she sips her coffee. You try to ignore her, returning to your incomplete plans and quiet mumblings, before you notice her stand up from her table, and watch as she approaches the chair next to you, silently pulling it out, and taking a seat.
+
+***
+
+## Infiltration/The Insider - Imogen
+
+* Name: Imogen
+* Pronouns: She/They
+* Age: 27
+* Species: Grey-Haired Flying Fox (Megabat)
+* Background: Small time criminal turned insider
+* Role: Infiltration/The Insider
+* Height: 5'9"
+* Nationality: Australian (Lighter accent instead of harsh)
+
+### General:
+
+* Smaller time criminal in the past, landed a job as a bank teller because they needed something more stable, or could be convinced to pose as a bank teller to be an insider for the job.
+* Potential thrill seeker as to why they join up with the job, or main draw, they miss living life and theur current life while better stability is not better for them mentally.
+* Could be met somewhere like an alley or some adjacent place, maybe met during the shift break, and further followed up in different locations.
+* Could connect to Average Joe background, as they don't like working as a bank teller, but life or some factor kind of pushed them to do so.
+* Australian, accent could be lighter/worn as they have lived in the city a while.
+* Older tattoos and piercings, maybe neck, nose, and ears to show they do have a rougher past but are now a bank teller in their new life.
+
+### Dialogue Potential:
+
+* "You ever just... wanna quit. Like, get up and just... leave it all"
+* Yeah, I know what to do if shit kicks off"
+* "Good god I need another cig for this."
+
+### Potential Intro Section:
+
+You duck around the corner into the alley beside the bank, scanning the wall of the large building for cameras, alarms, or any other devices that may put a stop to your payday. After a minute of slowly casing the side, you make your way into the back alley of the building, reminiscent of a dim corridor with a single, yellow light above an exit door. Wanting a closer look at the door, it isn't until a good five or six steps from the door when you notice a woman sitting on what seems to be an overturned bucket, her head gently bouncing to the the music you presume is playing from her headphones, with her eyes closed and a gentle orange glow coming from between her fingers. Based on her clothes you can guess that she likely works at the bank, and seeing she’s outside rather than in, it's safe to assume she's on some sort of break.
 
 
 ***
