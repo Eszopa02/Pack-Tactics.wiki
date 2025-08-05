@@ -40,6 +40,34 @@ The sounds of the machine shop are loud and overwhelming at first. Between power
 
 ***
 
+## Sniper/Lookout - Monte
+
+* Name: Monte
+* Pronouns: She/Her
+* Age: 2--30
+* Species: Red Fox
+* Background: Trained sharpshooter, potential foreign military
+* Role: Sniper/lookout
+* Height: 5'7" (6 inches of ear)
+* Nationality: French
+
+### General:
+
+* Reverse French stereotypes, more grimery/dirty instead of prim/proper
+* Originally brought on as a look out, brought her gun with her
+* Potentially met at a cafe, overhears you talking to yourself and introduces herself, when her credentials are questioned she discreetly pulls a weapon/gun, leaves you her card at the end of the exchange
+* Gritty personality, with a French polish
+* Drifter earns some bonus trsut as they are both not from the area/out of town, perhaps some dialogue about homesickness/previous home
+* Potential Femmer Fatale/Femme Fatale Traits
+
+### Potential Dialogue:
+
+### Potential Intro Section:
+You take your seat at the cafe, you're taking a moment to collect your thoughts, quietly muttering a plan to yourself as you slowly grip the mug the barista has placed in front of you. There's not much time to come up with a plan to pull this job off, and even less so to find people actually interested in taking the job. You continue to mutter to yourself in between sips, the coffee helping to straighten your thoughts, and the details of potential routes and avenues to take shoddily snapping together. You take another sip, and that's when you notice her, a fox subtly eyeing you from the corner of the cafe, her red ears twitching a little as she sips her coffee. You try to ignore her, returning to your incomplete plans and quiet mumblings, before you notice her stand up from her table, and watch as she approaches the chair next to you, silently pulling it out, and taking a seat.
+
+
+***
+
 # Ideas
 
 * Deer Character, Dog Character, Lion Character, Secretary Bird Character. Bat Character
