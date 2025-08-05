@@ -2,6 +2,19 @@
 
 ***
 
+## Fixer
+
+* Name: 
+* Pronouns: Secretary Bird
+* Background: Fixer
+* Role: Fixer
+* Height: 6'5"
+* Nationality: African
+
+### Potential Intro Section:
+The sounds of the machine shop are loud and overwhelming at first. Between power drills and ignition sputtering, there is an immediate assault on your senses. Following the source of the noise you catch sight of who you can assume to be your promised mechanic. A lion, half of their body obscured under a large truck they seemed to be working on. You stand there awkwardly for a while, waiting for a break in the volume to finally announce yourself. The individual before you glances in your direction, setting down their tools before sliding their cart out from under the vehicle. They rise to greet you extending a hand, the other moving to rub the back of their neck awkwardly.
+***
+
 ## Mechanic - Layne
 
 * Name: Layne
@@ -13,12 +26,16 @@
 * Height: 5'10"
 * Nationality: American
 
-### Potential Intro Section:
-The sounds of the machine shop are loud and overwhelming at first. Between power drills and ignition sputtering, there is an immediate assault on your senses. Following the source of the noise you catch sight of who you can assume to be your promised mechanic. A lion, half of their body obscured under a large truck they seemed to be working on. You stand there awkwardly for a while, waiting for a break in the volume to finally announce yourself. The individual before you glances in your direction, setting down their tools before sliding their cart out from under the vehicle. They rise to greet you extending a hand, the other moving to rub the back of their neck awkwardly.
+### General:
 
+* Tall, Sass, Better than you
+* A lot of speech talking down to you initally, though for the corpo background she speaks with you more on an equal level.
 
+### Potential Dialogue:
 
-
+* "You're here to the job, not worry about the details."
+* "With all due respect, I've been doing this for a while now, I don't need pointers from a suit about to go out of business" (Corporate Retaliation)
+* Listen, I'm going to need you to cut the shit, and get a crew"
 
 ***
 
