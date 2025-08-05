@@ -62,6 +62,11 @@ The sounds of the machine shop are loud and overwhelming at first. Between power
 
 ### Potential Dialogue:
 
+* "You're not from around here are you?" "It's okay, neither am I"
+* Gun barrel pressed to your side "How do my credentials check out now?"
+* "You ever miss your home?" - "All the time," "I don't think about it a lot," "This is my home now."
+* I don't get it... Why'd you pick me?" "You made a lasting impression." "You had a 50 cal pressed against my liver."
+
 ### Potential Intro Section:
 You take your seat at the cafe, you're taking a moment to collect your thoughts, quietly muttering a plan to yourself as you slowly grip the mug the barista has placed in front of you. There's not much time to come up with a plan to pull this job off, and even less so to find people actually interested in taking the job. You continue to mutter to yourself in between sips, the coffee helping to straighten your thoughts, and the details of potential routes and avenues to take shoddily snapping together. You take another sip, and that's when you notice her, a fox subtly eyeing you from the corner of the cafe, her red ears twitching a little as she sips her coffee. You try to ignore her, returning to your incomplete plans and quiet mumblings, before you notice her stand up from her table, and watch as she approaches the chair next to you, silently pulling it out, and taking a seat.
 
