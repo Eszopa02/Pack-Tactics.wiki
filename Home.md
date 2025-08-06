@@ -4,6 +4,8 @@ Welcome to _Pack Tactics_ Wiki Page!
 
 _Pack Tactics_ is a cyberpunk-themed visual novel, choose your own backstory and your crew, and set out on a mission to rob a bank. 
 
+Watch our [Trailer](https://www.youtube.com/watch?v=HYcLc_mpang)
+
 
 If you would like to learn more about the project, check out these links:
 
