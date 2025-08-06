@@ -2,4 +2,4 @@
 
 ### Game Locations
 
-![](https://drive.google.com/file/d/1VSxediH2_ve6TeYdVVbB4rFMpkXnbIM4/view?usp=sharing)
+![](https://raw.githubusercontent.com/Eszopa02/Pack-Tactics/refs/heads/Game/Screenshots/Moodboard%20-%20Settings%20Concepts.png)
