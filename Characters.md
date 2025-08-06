@@ -103,8 +103,38 @@ You take your seat at the cafe, you're taking a moment to collect your thoughts,
 
 You duck around the corner into the alley beside the bank, scanning the wall of the large building for cameras, alarms, or any other devices that may put a stop to your payday. After a minute of slowly casing the side, you make your way into the back alley of the building, reminiscent of a dim corridor with a single, yellow light above an exit door. Wanting a closer look at the door, it isn't until a good five or six steps from the door when you notice a woman sitting on what seems to be an overturned bucket, her head gently bouncing to the the music you presume is playing from her headphones, with her eyes closed and a gentle orange glow coming from between her fingers. Based on her clothes you can guess that she likely works at the bank, and seeing she’s outside rather than in, it's safe to assume she's on some sort of break.
 
-
 ***
+
+## The Muscle - Ace Hound
+
+* Name: Ace Hound
+* Pronouns: He/Him
+* Age: 40-50
+* Species: Grey Wolf
+* Background: Ex Military
+* Role: General Help/The Muscle
+* Height: 6'3"
+* Nationality: Southern American (In regards to speech)
+
+### General:
+
+* I did my time, learned a lot, but you would have to drag me back (+trust for mercenary background as mutual respect)
+* Potentially met at a bar
+* Whisky drinker, the hard stuff, his liver... GONE (Potential trust point, buy him a drink, trust gained on choosing correct choice, brown liquor)
+* Well toned, due to service, kept regime so still a bit tones, the muscle
+* Personality, gruff but not an ass. "You're pretty young to be doing this kid." 
+* Grey muzzle, locket necklace (circulat/pocket watch shape of dead fiance) Dog tag bracelet, ear bullet hole (is deaf in that ear)
+* Response to inquiry about past lover, "I'm sorry for your loss", "Yikes," (Average Joe) "Cowabummer"
+* Refers to player as kid
+
+### Dialogue Potential:
+
+* Glances you once over "Aren't you a little young to be doing this?" (potential unique response for Mercenary background +trust)
+* "Could you repeat that" / "Come again" - "You want me to repeat it again?" "...yes"
+
+### Potential Intro Section:
+
+Upon entering the place, you are treated to the undeniable smell of booze and bar food, the sound of various conversations, televisions, and music hitting your ears only seconds after. You scan the large room, its many tables and spots at the bar hopefully giving you plenty of options when it comes to building a crew. You spend the next couple hours bouncing between the various different faces and groups that make up the crowd, receiving at the least cold shoulders and ignored speech, and at most the occasional threat or flash of teeth and claws. After a few hours of getting turned down, or threatened outright, you approach a corner of the bar, its distance from the rest of the crowd and televisions notable as you can finally begin to hear yourself think again. You take a seat at the countertop, ordering yourself a drink before you call it a night, when you notice the large wolf you sat next to, a military patch on his sleeve catching your eye. He appears large, more rugged than a majority you’ve run into tonight, and as far as you can guess is the only person you’ve yet to talk to.
 
 # Ideas
 
